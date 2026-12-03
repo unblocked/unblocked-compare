@@ -259,6 +259,8 @@ export interface Config {
   // Acceptance criteria: with them, the requirement list comes from task +
   // criteria and is used by the checker and judge even without --review.
   criteria?: string;
+  // Where runs and batches are written; defaults to results/ in the working directory.
+  resultsDir?: string;
   // Set: the Unblocked arm uses the simulated context engine (implies CLI mode).
   contextEngine?: ContextEngineConfig;
   timeoutSeconds: number;

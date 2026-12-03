@@ -33,7 +33,9 @@ program
   .option("--review", "Requirement-check-and-fix rounds per arm until every task requirement is met, or the cap", false)
   .option("--max-review-rounds <n>", "Cap on review-and-fix rounds when --review is on", "3")
   .option("--repeat <n>", "Full comparisons to run for this task; the batch summary aggregates them", "2")
-  .option("--concurrency <n>", "Repeats to run at once", "2");
+  .option("--concurrency <n>", "Repeats to run at once", "2")
+  .option("--criteria <string>", "Acceptance criteria: the requirement list for the checker and judge")
+  .option("--results-dir <path>", "Directory to write runs and batches into", "results");
 
 program.parse();
 const opts = program.opts();
@@ -75,6 +77,8 @@ const config: Config = {
   reviewRounds: opts.review ? Math.max(1, parseInt(opts.maxReviewRounds, 10) || 3) : 0,
   repeat: Math.max(1, parseInt(opts.repeat, 10) || 2),
   concurrency: Math.max(1, parseInt(opts.concurrency, 10) || 2),
+  criteria: opts.criteria?.trim() || undefined,
+  resultsDir: path.resolve(opts.resultsDir),
 };
 
 runBatch(config).catch((err) => {

@@ -68,6 +68,8 @@ bun start -- --agent codex --model gpt-5.5 --repo /path/to/repo --task "implemen
 | `--cli` | Use the Unblocked CLI via the shell instead of MCP; the MCP server is then off in both arms | `false` |
 | `--repeat <n>` | Full comparisons to run for this task; the batch summary aggregates them | `2` |
 | `--concurrency <n>` | Comparisons to run at once | `2` |
+| `--criteria <string>` | Acceptance criteria: with them, the requirement list comes from the task plus the criteria, and the checker and judge grade against it even without `--review` | none |
+| `--results-dir <path>` | Directory that runs and batches are written into | `results` |
 | `--review` | Requirement check and fix rounds per arm until every task requirement is met, or the cap | `false` |
 | `--max-review-rounds <n>` | Cap on check-and-fix rounds when `--review` is on | `3` |
 | `--checker-model <model>` | Model for the requirement check: extracts the list, grades each requirement per round, rules on disputes | `sonnet` |

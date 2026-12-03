@@ -402,7 +402,7 @@ export async function run(config: Config, outDirOverride?: string, sharedSpec?: 
   const ctx: RunContext = { agentCommitsByArm: new Map(), worktreeByArm: new Map(), reviewSpec: null };
 
   const timestamp = new Date().toISOString().replace(/[:.]/g, "-") + "-" + randomBytes(2).toString("hex");
-  const outDir = outDirOverride ?? path.join(process.cwd(), "results", `run-${timestamp}`);
+  const outDir = outDirOverride ?? path.join(config.resultsDir ?? path.join(process.cwd(), "results"), `run-${timestamp}`);
   const baselineDir = path.join(outDir, "baseline");
   const unblockedDir = path.join(outDir, "unblocked");
   fs.mkdirSync(baselineDir, { recursive: true });
@@ -522,7 +522,7 @@ export async function runBatch(config: Config): Promise<{ batchDir: string; resu
     return { batchDir: path.dirname(r.baseline.run.jsonlPath.replace(/\/baseline\/[^/]+$/, "")), results: [r] };
   }
   const timestamp = new Date().toISOString().replace(/[:.]/g, "-") + "-" + randomBytes(2).toString("hex");
-  const batchDir = path.join(process.cwd(), "results", `batch-${timestamp}`);
+  const batchDir = path.join(config.resultsDir ?? path.join(process.cwd(), "results"), `batch-${timestamp}`);
   fs.mkdirSync(batchDir, { recursive: true });
   log(`Batch: ${config.repeat} repeats, ${config.concurrency} at a time → ${batchDir}`);
   let sharedSpec: ReviewSpec | undefined;

@@ -1,4 +1,24 @@
-# unblocked-compare
+<p align="center">
+  <a href="https://getunblocked.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://getunblocked.com/public/unblocked-logo-wordmark-on-dark.svg">
+      <img src="https://getunblocked.com/public/unblocked-logo-wordmark.svg" alt="Unblocked" height="48">
+    </picture>
+    <h3 align="center">unblocked-compare</h3>
+  </a>
+</p>
+
+<p align="center">
+  Local A/B comparison tool: your LLM + toolchain vs your LLM + Unblocked
+</p>
+
+<p align="center">
+  <a href="#usage"><strong>Usage</strong></a> ·
+  <a href="#reading-the-report"><strong>Reading the report</strong></a> ·
+  <a href="#context-engine-simulator"><strong>Context engine simulator</strong></a> ·
+  <a href="https://getunblocked.com"><strong>Unblocked</strong></a>
+</p>
+<br/>
 
 Two tools for measuring what [Unblocked](https://getunblocked.com) adds to the coding agent a team already uses:
 

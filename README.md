@@ -1,6 +1,27 @@
-# unblocked-compare
+<p align="center">
+  <a href="https://getunblocked.com/?utm_source=github&utm_medium=readme&utm_campaign=unblocked_compare">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://getunblocked.com/public/unblocked-logo-wordmark-on-dark.svg">
+      <img src="https://getunblocked.com/public/unblocked-logo-wordmark.svg" alt="Unblocked" height="48">
+    </picture>
+    <h3 align="center">unblocked-compare</h3>
+  </a>
+</p>
 
-Two tools for measuring what [Unblocked](https://getunblocked.com) adds to the coding agent a team already uses:
+<p align="center">
+  Local A/B comparison tool: your LLM + toolchain vs your LLM + Unblocked
+</p>
+
+<p align="center">
+  <a href="https://docs.getunblocked.com/?utm_source=github&utm_medium=readme&utm_campaign=unblocked_compare"><strong>Docs</strong></a> ·
+  <a href="https://docs.getunblocked.com/api-reference?utm_source=github&utm_medium=readme&utm_campaign=unblocked_compare"><strong>API</strong></a> ·
+  <a href="https://docs.getunblocked.com/changelog?utm_source=github&utm_medium=readme&utm_campaign=unblocked_compare"><strong>Changelog</strong></a> ·
+  <a href="https://getunblocked.com/?utm_source=github&utm_medium=readme&utm_campaign=unblocked_compare"><strong>Unblocked</strong></a>
+</p>
+
+---
+
+Two tools for measuring what [Unblocked](https://getunblocked.com/?utm_source=github&utm_medium=readme&utm_campaign=unblocked_compare) adds to the coding agent a team already uses:
 
 | Command | Question it answers |
 |---|---|
@@ -42,7 +63,7 @@ Supported agents (`--agent`):
 - [Bun](https://bun.sh) runtime
 - The CLI of the agent under test, installed and authenticated: `claude`, `agent` (Cursor) or `codex`
 - [Claude Code CLI](https://docs.anthropic.com/en/docs/claude-code) (`claude`) in every case: the requirement check, attribution, quality judge and impact passes run through `claude -p` whatever agent is under test
-- Unblocked configured as an MCP server in the agent under test (`~/.claude.json` or `~/.codex/config.toml`), or the [Unblocked CLI](https://getunblocked.com), authenticated, for `--cli` mode and for Cursor
+- Unblocked configured as an MCP server in the agent under test (`~/.claude.json` or `~/.codex/config.toml`), or the [Unblocked CLI](https://getunblocked.com/?utm_source=github&utm_medium=readme&utm_campaign=unblocked_compare), authenticated, for `--cli` mode and for Cursor
 
 ### Usage
 
